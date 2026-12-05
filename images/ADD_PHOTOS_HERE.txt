@@ -1,0 +1,1 @@
+Place profile.jpg and any project images in this folder. See README.md for instructions.
